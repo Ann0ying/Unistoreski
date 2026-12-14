@@ -6,7 +6,7 @@
     "file": "unistore.unistore",
     "url": "https://raw.githubusercontent.com/Ann0ying/Unistoreski/main/unistore.unistore",
     "version": 3,
-    "revision": 22
+    "revision": 23
   },
   "storeContent": [
     {
@@ -94,28 +94,28 @@
       }
     },
     {
-      "SH-3DS-v0.9.1.1.3dsx": [
+      "SH-3DS-v0.9.5.3dsx": [
         {
           "type": "downloadFile",
-          "file": "https://github.com/platonovns/sh-3ds/releases/download/sh-3ds-v0.9.1.1/SH-3DS-v0.9.1.1.3dsx",
-          "output": "%3DSX%/SH-3DS-v0.9.1.1.3dsx",
-          "message": "Downloading SH-3DS-v0.9.1.1.3dsx..."
+          "file": "https://github.com/platonovns/sh-3ds/releases/download/sh-3ds-v0.9.5/SH-3DS-v0.9.5.3dsx",
+          "output": "%3DSX%/SH-3DS-v0.9.5.3dsx",
+          "message": "Downloading SH-3DS-v0.9.5.3dsx..."
         }
       ],
-      "SH-3DS-v0.9.1.1.cia": [
+      "SH-3DS-v0.9.5.cia": [
         {
           "type": "downloadFile",
-          "file": "https://github.com/platonovns/sh-3ds/releases/download/sh-3ds-v0.9.1.1/SH-3DS-v0.9.1.1.cia",
-          "output": "sdmc:/SH-3DS-v0.9.1.1.cia",
-          "message": "Downloading SH-3DS-v0.9.1.1.cia..."
+          "file": "https://github.com/platonovns/sh-3ds/releases/download/sh-3ds-v0.9.5/SH-3DS-v0.9.5.cia",
+          "output": "sdmc:/SH-3DS-v0.9.5.cia",
+          "message": "Downloading SH-3DS-v0.9.5.cia..."
         },
         {
           "type": "installCia",
-          "file": "/SH-3DS-v0.9.1.1.cia"
+          "file": "/SH-3DS-v0.9.5.cia"
         },
         {
           "type": "deleteFile",
-          "file": "sdmc:/SH-3DS-v0.9.1.1.cia"
+          "file": "sdmc:/SH-3DS-v0.9.5.cia"
         }
       ],
       "info": {
@@ -128,10 +128,10 @@
         "console": [
           "3DS"
         ],
-        "version": "sh-3ds-v0.9.1.1",
+        "version": "sh-3ds-v0.9.5",
         "license": "GPL-3.0",
-        "last_updated": "2026-11-04 at 18:16 (UTC)",
-        "releasenotes": "sh-3ds-v0.9.1.1 (2026-11-04)\nSH-3DS v0.9.1.1\n\nThis update to v0.9.1 ships the verified New Nintendo 3DS build with the project's recommended starting settings for controls, map brightness and other gameplay options. Fresh defaults include Hybrid controls, 40% map brightness, 60 FPS gameplay pacing, the map enabled, HP LED, HUD off, and automatic lower-screen management. You can adjust these settings in the pause menu. Existing saved settings take precedence over fresh defaults.\n\nThe attached binaries are the previously verified v0.9.1 build, renamed for this release; their internal version metadata remains v0.9.1. No game code was changed for this publication.\n\nGame data\n\nRequires your own legally obtained Silent Hill NTSC-U (USA), SLUS-00707 v1.1 disc image. Place the raw single-track MODE2/2352 image and its CUE at sdmc:/3ds/silenthill/sh1.bin and sdmc:/3ds/silenthill/sh1.cue. The required disc image is not supplied. New Nintendo 3DS family systems are the supported target.\n\nSHA-256\n\ntext\n9aaaa269dfab4e0c9bb4ba8a70d39fecf13e79d7cce9b348dce46c8e762ddc81  SH-3DS-v0.9.1.1.3dsx\nf54965942a3f2013cccb425d3efc44a45ff9dc1172aef149eb5422bd040d9bec  SH-3DS-v0.9.1.1.cia\n\n----------\n\nsh-3ds (2026-11-01)\nSH-3DS — First Public Release\n\nCompatibility / testing\n\nThe game has been played from beginning to end on a real New Nintendo 3DS.\n\nMy complete playthrough used the Good+ ending. Other endings have not yet been personally tested, so please report any issues you encounter.\n\nThis is the first public release, so there may still be bugs or hardware-specific issues that I haven't encountered during testing.\n\nGame data\n\nSH-3DS does not include any original Silent Hill game data.\n\nYou must provide the game image from your own legally obtained copy of Silent Hill.\n\nCurrently, SH-3DS supports the NTSC-U (USA) SLUS-00707 v1.1 release.\n\nPlace the following files on your SD card:\n\nsdmc:/3ds/silenthill/sh1.bin\nsdmc:/3ds/silenthill/sh1.cue\n\nThe filenames must be exactly sh1.bin and sh1.cue.\n\nFeedback\n\nBug reports are welcome. If you encounter a problem, please include where it happened, what you were doing, and whether the issue can be reproduced.",
+        "last_updated": "2026-12-13 at 17:28 (UTC)",
+        "releasenotes": "sh-3ds-v0.9.5 (2026-12-13)\nSH-3DS v0.9.5\n\nOne build now runs on both Old and New Nintendo 3DS systems. New 3DS adds stereoscopic 3D and three optional camera views. The port now recognizes nine disc revisions across the US, Europe and Japan.\n\nWhat's new since v0.9.1.1\n\n- Old 3DS support. The game detects your system, selects a hardware profile and keeps the original camera on Old 3DS. Start with a 30 FPS limit on older systems.\n- Stereoscopic 3D. Use the depth slider on supported New 3DS models. Set it to zero for a single view. Prerendered movies remain 2D.\n- More camera choices. Switch between Original, TPS, over-the-shoulder and First Person on New 3DS. Each view remembers its own controls, button assignments and run mode. Adjust C-stick sensitivity and axis inversion independently.\n- Text options. Preview dialogue and interaction text in an Alchemilla room. Set depth, outline and frame separately for each style. Outlines start off, and you can disable cutscene subtitles.\n- Regional support. Use USA 1.0 or 1.1, Europe 1.0, Japan 1.0, 1.1 or 1.2, or any of the three corresponding Japan FIX variants. The European disc offers five languages. Each region has its own virtual memory cards.\n- Rendering and audio. A hybrid PICA200 renderer, updated geometry and texture caches, and changes to audio mixing and movie decoding reduce the work per frame. New 3DS loads nearby outdoor geometry earlier to reduce visible gaps and pop-in.\n\nFixes and refinements\n\n- TPS keeps its vertical angle when crossing street bou...\n\n----------\n\nsh-3ds-v0.9.1.1 (2026-11-04)\nSH-3DS v0.9.1.1\n\nThis update to v0.9.1 ships the verified New Nintendo 3DS build with the project's recommended starting settings for controls, map brightness and other gameplay options. Fresh defaults include Hybrid controls, 40% map brightness, 60 FPS gameplay pacing, the map enabled, HP LED, HUD off, and automatic lower-screen management. You can adjust these settings in the pause menu. Existing saved settings take precedence over fresh defaults.\n\nThe attached binaries are the previously verified v0.9.1 build, renamed for this release; their internal version metadata remains v0.9.1. No game code was changed for this publication.\n\nGame data\n\nRequires your own legally obtained Silent Hill NTSC-U (USA), SLUS-00707 v1.1 disc image. Place the raw single-track MODE2/2352 image and its CUE at sdmc:/3ds/silenthill/sh1.bin and sdmc:/3ds/silenthill/sh1.cue. The required disc image is not supplied. New Nintendo 3DS family systems are the supported target.\n\nSHA-256\n\ntext\n9aaaa269dfab4e0c9bb4ba8a70d39fecf13e79d7cce9b348dce46c8e762ddc81  SH-3DS-v0.9.1.1.3dsx\nf54965942a3f2013cccb425d3efc44a45ff9dc1172aef149eb5422bd040d9bec  SH-3DS-v0.9.1.1.cia\n\n----------\n\nsh-3ds (2026-11-01)\nSH-3DS — First Public Release\n\nCompatibility / testing\n\nThe game has been played from beginning to end on a real New Nintendo 3DS.\n\nMy complete playthrough used the Good+ ending. Other endings have not yet been personally tested, so please report any issues you encounter.\n\nThis is the first public release, so there may still be bugs or hardware-specific issues that I haven't encountered during testing.\n\nGame data\n\nSH-3DS does not include any original Silent Hill game data.\n\nYou must provide the game image from your own legally obtained copy of Silent Hill.\n\nCurrently, SH-3DS supports the NTSC-U (USA) SLUS-00707 v1.1 release.\n\nPlace the following files on your SD card:\n\nsdmc:/3ds/silenthill/sh1.bin\nsdmc:/3ds/silenthill/sh1.cue\n\nThe filenames must be exactly sh1.bin and sh1.cue.\n\nFeedback\n\nBug reports are welcome. If you encounter a problem, please include where it happened, what you were doing, and whether the issue can be reproduced.",
         "wiki": "https://github.com/platonovns/sh-3ds"
       }
     },
